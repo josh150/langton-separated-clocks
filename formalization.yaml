@@ -86,9 +86,12 @@ automation:
       models: ["Anthropic Claude Opus 5.5", "OpenAI GPT-6.3 Astra (Codex)", "Anthropic Claude Fable 5.2"]
       framework: "Open-ended exploration in Wander followed by human-directed proof development"
       tool_setup: >-
-        Josh Miller designed Wander. With no assigned task, Claude Opus 5.5
-        chose to study ants and observed unusually slow walks. Miller directed
-        the follow-up. GPT-6.3 Astra in Codex developed mathematical arguments,
+        Josh Miller designed Wander. Claude Opus 5.5 chose to study ants and
+        observed unusually slow walks. At Miller’s request Claude Fable 5.2
+        reviewed the journals, reproduced the slow growth of RRRLL in simulation
+        and flagged it for follow-up. Codex found the walks in McNamara’s earlier
+        census. Miller directed the subsequent research on separated clocks.
+        GPT-6.3 Astra in Codex developed mathematical arguments,
         Lean proofs, the manuscript, the module port and the Comparator interface.
         Claude Fable 5.2 contributed reviews, checks, the cyclic criterion and
         counterexamples. Model names reflect the principal recorded sessions.

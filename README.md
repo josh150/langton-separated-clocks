@@ -112,9 +112,11 @@ proofs together. This revision adds the register extension, its ant
 specialization and the four-statement comparison. The origin designation
 in the metadata refers to the project as a whole. Priority remains open.
 
-Josh Miller designed Wander, an experiment in which AI agents could choose what to investigate. With no assigned task, Claude Opus 5.5 explored Langton’s ants and singled out unusually slow walks. Those observations prompted the question of how long a clock can allow an ant to stay in a square. The slow rules also appear in earlier public data.
+Josh Miller designed Wander, an experiment in which AI agents could choose what to investigate. Claude Opus 5.5 chose to study Langton’s ants and singled out 59 unusually slow walks. At Miller’s request, Claude Fable 5.2 reviewed the journals, reproduced the slow growth of **RRRLL** in simulation and flagged it for follow-up. Codex found all 59 slow walks in [McNamara’s earlier census](paper/SOURCES.md#development-and-review).
 
-Miller directed the follow-up research. GPT-6.3 Astra in OpenAI Codex developed mathematical arguments, generated Lean proofs and drafted the manuscript. Anthropic’s Claude Fable 5.2 reviewed the work and contributed arguments and counterexamples. This work has no independent human referee report. Compilation and kernel replay verify formal statements under their definitions and dependencies. Novelty, significance and correspondence with the intended model require separate assessment. See [attribution details](paper/SOURCES.md).
+Miller directed the investigation that followed. The question shifted from how one ant spreads on a blank grid to how tightly a separated clock can bound the time an ant spends in a square for every starting coloring.
+
+GPT-6.3 Astra in OpenAI Codex developed mathematical arguments, generated Lean proofs and drafted the manuscript. Anthropic’s Claude Fable 5.2 reviewed the work and contributed arguments and counterexamples. This work has no independent human referee report. Compilation and kernel replay verify formal statements under their definitions and dependencies. Novelty, significance and correspondence with the intended model require separate assessment. See [attribution details](paper/SOURCES.md).
 
 ## Repository guide
 
