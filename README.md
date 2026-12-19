@@ -1,5 +1,7 @@
 # Optimal separated clocks for cyclic Langton ants
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-19-000190.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000190)
+
 **AI-assisted research draft · Unrefereed · 16 December 2026**
 
 **[How the Ant Remembers Home](paper/How-the-ant-remembers-home-expanded.pdf)** · Illustrated introduction for general readers, revised edition (PDF, 15 pages)
@@ -27,8 +29,10 @@ Start with [Challenge.lean](Challenge.lean). It gives the complete statements
 using only Mathlib imports. [AntSolution.lean](AntSolution.lean) supplies proofs
 under the same names. [comparator.json](comparator.json) selects the four
 results and [formalization.yaml](formalization.yaml) records sources,
-authorship, automation and scope. This snapshot is prepared for review.
-It makes no claim of Palomar registration.
+authorship, automation and scope. The four claims are registered as
+[PALOMAR-2026-12-19-000190 v1](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000190&version=1), at commit
+[`806a0a7`](https://github.com/josh150/langton-separated-clocks/commit/806a0a70184d3d6ba757c52768dc4f0355b20c9b).
+Later repository changes are outside that registered snapshot.
 
 A pose specifies a cell and an incoming heading. Choose whether the arrival
 axis is vertical on cells of even coordinate sum. On odd cells it switches
