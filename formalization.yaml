@@ -43,6 +43,15 @@ sources:
     id: "https://doi.org/10.5281/zenodo.23844710"
     relationship: background
     note: "Preprint v0.1.1, Lemma 2.1 treats constant increments on the plane."
+  - title: "How Long Can the Escaping Ant Be Confined?"
+    authors: ["Kossi Roland Etse"]
+    type: paper
+    id: "https://doi.org/10.4230/LIPIcs.MFCS.2026.49"
+    relationship: background
+    note: >-
+      MFCS 2026, also arXiv:2606.26677. Bounds and exact small values for the
+      escape time of the classical ant. Context for the clock budgets. Not
+      used in the proofs.
   - title: "langton-two-black, SquareClockBarrier and SquareTimeClock"
     authors: ["imfinn"]
     type: other

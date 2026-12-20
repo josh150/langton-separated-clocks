@@ -27,6 +27,12 @@ ad304e38a55b225d5568272bba03f80bd87d4d31dd7bfacad2e33a669783acd5  SquareTimeUppe
 
 The earlier clock and barrier deserve credit regardless of how the local proofs were developed. Our earlier additive results were produced before the close comparison in the third AI review. An earlier review had already identified the repository. No claim of independent priority is made.
 
+## Escape times
+
+Kossi Roland Etse, [How Long Can the Escaping Ant Be Confined?](https://doi.org/10.4230/LIPIcs.MFCS.2026.49), MFCS 2026, LIPIcs 386, 49:1–49:17, also [arXiv:2606.26677](https://arxiv.org/abs/2606.26677). Etse studies how long the classical ant can stay in a finite region, over all starting colorings. Theorem 5 bounds the time on an $n\times n$ square by $(n+1)!$. The paper also gives bounds for rectangles and exact square values through side nine.
+
+Those are escape times. The budgets here are the least ranges of separated clocks, which bound escape times from above. Etse counts the move that leaves the square and we count internal moves. His values 6 and 17 at sides two and three therefore mean 5 and 16 internal moves, against least separated budgets of 6 and 24. His exact values describe the ant, while ours describe what this kind of certificate can show. None of his results is used in our proofs.
+
 ## History-dependent bounds
 
 The [archived description of yutitan's November 2026 result](https://api.datacite.org/dois/10.5281/zenodo.24541702) reports a bound of $730(9/5)^n$ using 108 history states and 171 inequalities. The review could check the [record](https://doi.org/10.5281/zenodo.24541702) but could not verify the underlying proof. Additional history changes what the clock can observe. This comparison does not establish a sharper bound within our separated class.
